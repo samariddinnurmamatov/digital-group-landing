@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>НурФинанс</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="nav-links">
+                <div>
+                    <a href="">Инвестиционно-финансовая компания</a>
+                </div>
+                    <a href="#" style="display: flex; align-items: center; gap: 5px;"><img src="./image/NavigationArrow.png" alt=""> Город  Казань</a>
+                    <a href="#">О компании</a>
+                    <a href="#">Отзывы</a>
+                    <a href="#">Халяль подробно</a>
+                    <a href="#">Отчетность</a>
+                    <a href="#">Наши партнеры</a>
+                    <a href="#">Сотрудничество</a>
+                    <a href="#" style="display: flex; align-items: center; gap: 5px;">Контакты <img src="./image/MapTrifold.png" alt=""></a>
+                <div>
+                    <button>RU</button>
+                </div>
+            </div>
+            <hr>
+            <div class="header__all-flex">
+                <div class="header__logo"  data-aos="fade-up">
+                    <img src="./image/Frame.png" alt="НурФинанс">
+                </div>
+                <nav class="header__nav"  data-aos="fade-up">
+                    <ul class="header__nav-list">
+                        <li class="header__nav-item"><a href="#" class="header__nav-link">Инвестиции</a></li>
+                        <li class="header__nav-item"><a href="#" class="header__nav-link">Рассрочка</a></li>
+                        <li class="header__nav-item"><a href="#" class="header__nav-link">Калькулятор</a></li>
+                    </ul>
+                </nav>
+                <div class="header__contact" data-aos="fade-down">
+                    <a href="tel:88002700700" class="header__phone"><i class="fa-solid fa-phone"></i> 8 800 2700 700</a>
+                    <img src="./image/MagnifyingGlass.png" alt="" style="cursor: pointer;">
+                    <a href="#" class="header__login-btn style">Личный Кабинет</a>
+                    <a href="#" class="header__apply-btn style">Открыть счет</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-section__background">
+                <div class="container">
+                    <div class="hero-section__content-wrapper">
+                        <div class="hero__slider" data-aos="fade-right">
+                            <h2 class="hero-slider__title">Максимальная доля прибыли по вкладам <span class="hero-slider__subtitle">НурФинанс</span></h2>
+                            <p class="hero-slider__description">Инвестор получает наибольший капитализированный доход</p>
+                            <a href="#" class="hero-slider__link">Инвестиционные продукты</a>
+                        </div>
+                        <div class="hero-image" data-aos="fade-left">
+                            <img src="./image/Group 131.png" alt="" class="hero-image__img">
+                        </div>
+                        <div class="next-button" data-aos="fade-left">
+                            <img src="./image/Group 6.png" alt="" class="next-button__img">
+                            <img src="./image/Group 5.png" alt="" class="next-button__img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+         <!-- Features Section -->
+        <section class="features-section">
+            <div class="container">
+                <div class="features-section__all-flex">
+                    <div class="features-item" data-aos="fade-up">
+                        <img src="./image/Coin.png" alt="Coin" class="features-item__img">
+                        <span class="features-item__text">Накопляйте прибыль по вкладу</span>
+                    </div>
+                    <div class="features-item" data-aos="fade-up">
+                        <img src="./image/Wallet.png" alt="Wallet" class="features-item__img">
+                        <span class="features-item__text">Зарабатывайте чисто и прозрачно</span>
+                    </div>
+                    <div class="features-item" data-aos="fade-up">
+                        <img src="./image/ChartBar.png" alt="ChartBar" class="features-item__img">
+                        <span class="features-item__text">Вкладывайте в реальные активные компании</span>
+                    </div>
+                    <div class="features-item" data-aos="fade-up">
+                        <img src="./image/ShieldChevron.png" alt="ShieldChevron" class="features-item__img">
+                        <span class="features-item__text">Обеспечьте вложения надежными активами</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profit Section -->
+        <section class="profit-section">
+            <div class="container">
+                <div class="profit-section__all">
+                    <h2 class="profit-section__title" data-aos="fade-right">Рассчитай свои накопления и доход</h2>
+                    <div class="profit-section__calculator">
+                        <div class="profit-section__all-range">
+                            <div class="profit-section__range" data-aos="fade-up">
+                                <div class="profit-section__range-summa">
+                                    <p class="profit-section__range-label">Сумма вклада</p>
+                                    <h4 class="profit-section__range-value">1 000 000 ₽</h4>
+                                </div>
+                                <input type="range" class="profit-section__range-input" min="0" max="100" value="50">
+                            </div>
+                            <div class="profit-section__range" data-aos="fade-up">
+                                <div class="profit-section__range-summa">
+                                    <p class="profit-section__range-label">Срок инвестирования</p>
+                                    <h4 class="profit-section__range-value">24 месяца</h4>
+                                </div>
+                                <input type="range" class="profit-section__range-input" min="0" max="100" value="50">
+                            </div>
+                            <div class="profit-section__range" data-aos="fade-up">
+                                <div class="profit-section__range-summa">
+                                    <p class="profit-section__range-label">Пополнение вклада</p>
+                                </div>
+                                <div class="profit-section__radio-buttons">
+
+                                </div>
+                            </div>
+                            <div class="profit-section__range" data-aos="fade-up">
+                                <div class="profit-section__range-summa">
+                                    <p class="profit-section__range-label">Пополнение вклада</p>
+                                    <h4 class="profit-section__range-value">30 000 ₽ /в месяц</h4>
+                                </div>
+                                <input type="range" class="profit-section__range-input" min="0" max="100" value="50">
+                            </div>
+                        </div>
+                        <div class="profit-section__chart" data-aos="fade-left">
+                            <canvas id="profitChart" class="profit-section__chart-canvas" width="100" height="90"></canvas>
+                        </div>
+                        <div class="profit-section__details" data-aos="fade-left">
+                            <div class="profit-section__detail" data-aos="fade-up">
+                                <h3 class="profit-section__detail-title">12,5%</h3>
+                                <p class="profit-section__detail-description">Доходность</p>
+                            </div>
+                            <div class="profit-section__detail" data-aos="fade-up">
+                                <h3 class="profit-section__detail-title">282 366 ₽</h3>
+                                <p class="profit-section__detail-description">Сумма доходности</p>
+                            </div>
+                            <div class="profit-section__detail" data-aos="fade-up">
+                                <h3 class="profit-section__detail-title">1 282 366 ₽</h3>
+                                <p class="profit-section__detail-description">Итоговая сумма</p>
+                            </div>
+                            <a href="#" class="profit-section__cta" data-aos="fade-up">Инвестировать</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Investments Section -->
+        <section class="investments-section">
+            <div class="container">
+                <div class="investments-section__all-flex">
+                    <div class="investments-section__images" data-aos="fade-up-right">
+                        <img src="./image/investments.png" alt="" class="investments-section__image">
+                        <img src="./image/investments2.png" alt="" class="investments-section__background">
+                        <a href="#" class="investments-section__btn">Видео о работе компании <img src="./image/PlayCircle.png" alt="" class="investments-section__play-icon"></a>
+                    </div>
+                    <div class="investments-section__details" data-aos="fade-up-left">
+                        <h2 class="investments-section__title">Разумные инвестиции</h2>
+                        <p class="investments-section__description">Вкладывая свои деньги в ИФК «Нур Финанс», инвестор получает:</p>
+                        <div class="investments-section__info">
+                            <div class="investments-section__text" data-aos="fade-up">
+                                <div class="investments-section__info-item">
+                                    <span class="investments-section__info-number">1</span>
+                                    <h3 class="investments-section__info-title">Долгое и выгодное сотрудничество</h3>
+                                </div>
+                                <div class="investments-section__info-item">
+                                    <span class="investments-section__info-number">2</span>
+                                    <h3 class="investments-section__info-title">Долгое и выгодное сотрудничество</h3>
+                                </div>
+                                <p class="investments-section__details-description">От торговых операций, обеспеченных реальными активами. Доля в прибыли инвестора закрепляется в договоре в соответствии с условиями, которые зависят от суммы и срока инвестиционного вклада. В случае отрицательного финансового результата, убытки распределяются между инвесторами пропорционально доле каждого инвестора (вкладчика) в общем капитале компании.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chart Section -->
+        <section class="chart-section">
+            <div class="container">
+                <div class="chart-section__header">
+                    <div class="chart-section__text" data-aos="fade-up-right">
+                        <h2 class="chart-section__title">Доходность</h2>
+                        <p class="chart-section__description"> Доходность портфеля компании и инвестиционных вкладов «Нурфинанс» в % годовых за последние 11 месяцев</p>
+                    </div>
+                    <div class="legend" data-aos="flip-right">
+                        <div class="legend-item" data-datasetindex="0">
+                            <span class="legend-color"><img src="./image/Ellipse 1.png" alt=""></span>
+                            <span>Общая доходность</span>
+                        </div>
+                        <div class="legend-item" data-datasetindex="1">
+                            <span class="legend-color"><img src="./image/Ellipse 2.png" alt=""></span>
+                            <span>Средняя доходность инвесторов</span>
+                        </div>
+                    </div>
+                </div>
+                <canvas id="myChart" width="800" height="300"></canvas>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products-section">
+            <div class="container">
+                <div class="products-section__all-flex">
+                    <div class="products-section__text-one" data-aos="fade-right">
+                        <h2 class="products-section__title">Инвестиционные продукты</h2>
+                        <p>ИФК «Нурфинанс» готов принимать
+                            инвестиции в сумме от 100 000 рублей сроком
+                            от 3-х месяцев до 3-х лет на следующих условиях:
+                        </p>
+                    </div>
+                    <div class="products-section__text-two" data-aos="fade-left">
+                        <p>Вкладчик (инвестор) вносит денежные средства в капитал Товарищества на вере «Нурфинанс», становясь участником Товарищества на вере, неся риск убытков, связанных с деятельностью Товарищества, в пределах внесенного вклада, но при этом не принимает участие в осуществлении Товариществом предпринимательской деятельности. Такая форма участия инвестора основана на Шариатском стандарте «Мудараба». По договору, клиент-инвестор передает в управление свой капитал компании «Нур Финанс». Далее капитал направляются на финансирование торговых операций и бизнес-проектов. Начисление дохода, причитающегося к выплате Вкладчику (инвестору), осуществляется Товариществом ежемесячно.</p>
+                    </div>
+                </div>
+                <div class="products__list">
+                    <div class="products__item" data-aos="fade-up">
+                        <img src="./image/image 2.png" alt="" class="man">
+                        <img src="./image/Rectangle 378.png" alt="" class="rectangle">
+                        <p class="products__invest-title">Инвестиции</p>
+                        <h2 class="products__item-title">Вклад Накопительный</h2>
+                        <div class="products-rate-fle">
+                            <div>
+                                <p class="products__item-rate">17,5%</p>
+                                <span>Доходность, до</span>
+                            </div>
+                            <div>
+                                <p class="products__item-rate">90 дней</p>
+                                <span>Срок вклада, от</span>
+                            </div>
+                        </div>
+                        <p class="text">Доход выплачивается по окончании срока договора, возможно досрочное расторжение</p>
+                        <div class="btn">
+                            <a href="#" class="products__item-btn">Инвестировать</a>
+                            <a href="#" class="products__item-btn">Подробнее</a>
+                        </div>
+                    </div>
+                    <div class="products__item" data-aos="fade-up">
+                        <img src="./image/handsome-businessman-suit-glasses-cross-arms-chest-look 2.png" alt="" class="man">
+                        <img src="./image/Rectangle 378.png" alt="" class="rectangle">
+                        <p class="products__invest-title">Инвестиции</p>
+                        <h2 class="products__item-title">Вклад Активный</h2>
+                        <div class="products-rate-fle">
+                            <div>
+                                <p class="products__item-rate">16,5%</p>
+                                <span>Доходность, до</span>
+                            </div>
+                            <div>
+                                <p class="products__item-rate">90 дней</p>
+                                <span>Срок вклада, от</span>
+                            </div>
+                        </div>
+                        <p class="text">Доход выплачивается по окончании срока договора, возможно досрочное расторжение</p>
+                        <div class="btn">
+                            <a href="#" class="products__item-btn">Инвестировать</a>
+                            <a href="#" class="products__item-btn">Подробнее</a>
+                        </div>
+                    </div>
+                    <div class="products__item" data-aos="fade-up">
+                        <img src="./image/human3.png" alt="" class="man">
+                        <img src="./image/Rectangle 378.png" alt="" class="rectangle">
+                        <p class="products__invest-title">Инвестиции</p>
+                        <h2 class="products__item-title">Вклад Комфорт</h2>
+                        <div class="products-rate-fle">
+                            <div>
+                                <p class="products__item-rate">17,5%</p>
+                                <span>Доходность, до</span>
+                            </div>
+                            <div>
+                                <p class="products__item-rate">90 дней</p>
+                                <span>Срок вклада, от</span>
+                            </div>
+                        </div>
+                        <p class="text">Доход выплачивается по окончании срока договора, возможно досрочное расторжение</p>
+                        <div class="btn">
+                            <a href="#" class="products__item-btn">Инвестировать</a>
+                            <a href="#" class="products__item-btn">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Consultation Section -->
+        <section class="consultation-section">
+            <div class="container">
+                <div class="consultation-section__all-flex">
+                    <div class="consultation-section__left" data-aos="fade-right">
+                        <div class="consultation-section__text-one">
+                            <p>У вас остались вопросы?</p>
+                            <h3>Закажите консультацию специалиста</h3>
+                        </div>
+                        <div class="consultation-section__text-two">
+                            <p>Мы подробно ответим на все ваши вопросы и подберем наиболее удобный вариант вклада</p>
+                        </div>
+                        <div class="consultation-section__btn-group">
+                            <button type="submit" class="vopros__btn">Заказать консультацию</button>
+                            <button type="submit" class="vopros__btn">Онлайн чат</button>
+                        </div>
+                    </div>
+                    <div class="right-man" data-aos="fade-left">
+                        <img src="./image/Frame2.png" alt="">
+                        <img src="./image/Man.png" alt="" class="man">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- <section class="work-model-section">
+            <div class="container">
+                <h2 class="work-model__title">Модель работы</h2>
+                <p class="work-model__description">Мы система, которая занимается консультацией специалистов</p>
+                <a href="#" class="work-model__cta">Подробнее</a>
+            </div>
+        </section> -->
+        
+        <!-- Contact Section -->
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-all">
+                    <h2 class="contact__title">Онлайн-заявка вкладчика</h2>
+                    <form class="contact__form">
+                        <div class="contact-all-inp-flex">
+                            <div class="contact-form-one">
+                                <p class="txt">Контактные данные</p>
+                                <div class="contact-inp-flex">
+                                    <div class="contact-inp">
+                                        <p>Фамилия, Имя и Отчество</p>
+                                        <input type="text" class="contact__input" placeholder="Иванов Алексей Петрович">
+                                    </div>
+                                    <div class="contact-inp">
+                                        <p>Мобильный телефон</p>
+                                        <input type="tel" class="contact__input" placeholder="+998 ">
+                                    </div>
+                                </div>
+                                <div class="contact-inp-flex">
+                                    <div class="contact-inp">
+                                        <p>Электронная почта</p>
+                                        <input type="text" class="contact__input" placeholder="Name@mail.com">
+                                    </div>
+                                    <div class="contact-inp">
+                                        <p>Дата рождения</p>
+                                        <input type="tel" class="contact__input" placeholder="26.01.1984">
+                                    </div>
+                                </div>
+                                <div class="contact-inp-flex">
+                                    <div class="contact-inp">
+                                        <p>Гражданство</p>
+                                        <input type="text" class="contact__input" placeholder="Имею гражданство РФ">
+                                    </div>
+                                    <div class="contact-inp">
+                                        <p>Город проживания</p>
+                                        <input type="tel" class="contact__input" placeholder="Казань">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="contact-form-two" >
+                                <p class="txt">Параметры вклада</p>
+                                <div class="contact-inp-flex">
+                                    <div class="contact-inp">
+                                        <p>Фамилия, Имя и Отчество</p>
+                                        <input type="text" class="contact__input" placeholder="Иванов Алексей Петрович">
+                                    </div>
+                                </div>
+                                <div class="contact-inp-flex">
+                                    <div class="contact-inp">
+                                        <p>Дата рождения</p>
+                                        <input type="tel" class="contact__input" placeholder="26.01.1984">
+                                    </div>
+                                </div>
+                                <div class="contact-inp-flex">
+                                    <div class="contact-inp">
+                                        <p>Дата рождения</p>
+                                        <input type="tel" class="contact__input" placeholder="26.01.1984">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-btn">
+                            <button type="submit" class="contact__submit">Оформить заявку</button>
+                            <p>Заполняя форму, я принимаю
+                               <br> условия передачи информации</p>
+                        </div>
+                    </form>
+                    <div class="contact-img">
+                        <img src="./image/Mask Group.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <div class="footer-all">
+                <div class="fl-footer-one">
+                    <img src="./image/Frame.png" alt=""  data-aos="fade-right">
+                    <div class="inp" data-aos="fade-left">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Поиск по услугам">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="footer-col-one"  data-aos="fade-right">
+                        <div class="contact-info">
+                            <h1>8 800 2700 700</h1>
+                            <p>support@nur.finance</p>
+                        </div>
+                        <div class="address-info">
+                            <h3>Казань, ул. Мавлютова, дом 31</h3>
+                            <p>Мы работаем с 08:00 до 20:00</p>
+                        </div>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col" data-aos="fade-left">
+                        <h4>Инвестиции</h4>
+                        <ul>
+                            <li><a href="#">Вклад Накопительный</a></li>
+                            <li><a href="#">Вклад Активный</a></li>
+                            <li><a href="#">Вклад Комфорт</a></li>
+                            <li><a href="#">Калькулятор</a></li>
+                            <li><a href="#">Отзывы по инвестициям</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col" data-aos="fade-left">
+                        <h4>Рассрочка</h4>
+                        <ul>
+                            <li><a href="#">АвтоРассрочка</a></li>
+                            <li><a href="#">Долевое финансирование</a></li>
+                            <li><a href="#">Долговое финансирование</a></li>
+                            <li><a href="#">Калькулятор</a></li>
+                            <li><a href="#">Отзывы по займам</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col" data-aos="fade-left">
+                        <h4>Компания</h4>
+                        <ul>
+                            <li><a href="#">О компании</a></li>
+                            <li><a href="#">Новости</a></li>
+                            <li><a href="#">Отчетность</a></li>
+                            <li><a href="#">Сотрудничество</a></li>
+                            <li><a href="#">Реквизиты</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col" data-aos="fade-left">
+                        <h4>Информация</h4>
+                        <ul>
+                            <li><a href="#">Халяль подробно</a></li>
+                            <li><a href="#">Наши партнеры</a></li>
+                            <li><a href="#">Частые вопросы</a></li>
+                            <li><a href="#">Личный кабинет</a></li>
+                            <li><a href="#">Контакты</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-text-three">
+                    <h3>Заголовок о дом моментах</h3>
+                    <p>Давно выяснено, что при оценке дизайна и композиции читаемый текст мешает сосредоточиться. Lorem Ipsum используют потому, что тот обеспечивает более или менее стандартное заполнение шаблона, а также реальное распределение букв и пробелов в абзацах, которое не получается при простой дубликации "Здесь ваш текст.. Здесь ваш текст.. Здесь ваш текст.." Многие программы электронной вёрстки и редакторы HTML используют Lorem Ipsum в качестве текста по умолчанию, так что поиск по ключевым словам "lorem ipsum" сразу показывает, как много веб-страниц всё ещё дожидаются своего настоящего рождения. </p>
+                </div>
+
+                <div class="footer-text-four">
+                    <p>© 2021 АО «НурФинанс»</p>
+                    <p>Политика конфиденциальности</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"> </script>
+</body>
+</html>
